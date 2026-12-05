@@ -39,11 +39,10 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="about-section" id="about" aria-labelledby="about-label about-title">
+    <section class="about-section" id="about" aria-labelledby="about-title">
       <div class="container about-inner">
         <div class="about-intro">
           <div class="about-heading">
-            <p class="about-label" id="about-label">About me</p>
             <h1 id="about-title">Nguyen Tri Nam</h1>
             <p class="about-role">Senior software engineer <span class="about-location"><span aria-hidden="true">/</span> Paris, France</span></p>
           </div>
@@ -59,12 +58,26 @@
             <img src="assets/img/avt1.jpg" width="1032" height="960" alt="Portrait of Nguyen Tri Nam" fetchpriority="high" decoding="async">
           </div>
         </div>
-        <dl class="skills" aria-label="Technical skills">
-          <div><dt>Software engineering</dt><dd>C++, Python, Qt, software architecture</dd></div>
-          <div><dt>AI and computer vision</dt><dd>AI model integration, image processing, OpenCV</dd></div>
-          <div><dt>Graphics and performance</dt><dd>Real-time graphics, OpenGL, CUDA, multithreading</dd></div>
-          <div><dt>Tools and platforms</dt><dd>CMake, Git, Docker, CI/CD, WebAssembly, Windows, Linux</dd></div>
-        </dl>
+        <section class="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Technical expertise</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Software engineering</h3>
+              <p>Software architecture and application development</p>
+              <p class="skill-tools">C++, Python, Qt</p>
+            </div>
+            <div class="skill-group">
+              <h3>Computer vision, AI, and graphics</h3>
+              <p>Image processing, AI model integration, real-time rendering, GPU computing, and multithreading</p>
+              <p class="skill-tools">OpenCV, OpenGL, CUDA</p>
+            </div>
+            <div class="skill-group">
+              <h3>Build and delivery</h3>
+              <p>Build automation, version control, CI/CD, and AI agent workflows</p>
+              <p class="skill-tools">CMake, Git, Docker, Windows, Linux, WebAssembly</p>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -146,7 +159,7 @@
               <p class="career-period"><time datetime="2024-11">Nov 2024</time> – <time datetime="2026-05">May 2026</time></p>
               <div>
                 <h3>Senior Software Engineer</h3>
-                <p class="career-employer">OMI · Paris</p>
+                <p class="career-employer">OMI · Paris · Startup</p>
                 <p class="career-summary">Worked on the core engine for AI-assisted 3D generation. Built systems to orchestrate AI models, extended the application to support video, and developed C++ and Python components for the engine.</p>
                 <p class="career-stack">C++20 · Python · Qt 5 · WebAssembly · Blender · Docker · Linux</p>
               </div>
