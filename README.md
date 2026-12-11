@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Portfolio analytics
+
+The portfolio sends visit counts to the [GoatCounter dashboard](https://trinam-portfolio.goatcounter.com/). After publishing the change, open the [portfolio](https://trinamntn08.github.io/portfolio/) and look for `/portfolio/` in the dashboard.
+
+The counter runs on `trinamntn08.github.io`. To use a different dashboard, update `goatcounter-endpoint` in `index.html` to its public counting URL ending in `/count`. Ad blockers can prevent some visits from being counted.

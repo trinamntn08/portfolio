@@ -4,6 +4,22 @@
  * https://bootstrapmade.com/license/
  */
 
+const goatCounterEndpoint = document.querySelector('meta[name="goatcounter-endpoint"]')?.content.trim();
+
+if (goatCounterEndpoint && window.location.origin === "https://trinamntn08.github.io") {
+  const analyticsScript = document.createElement("script");
+  analyticsScript.async = true;
+  analyticsScript.crossOrigin = "anonymous";
+  analyticsScript.integrity = "sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ";
+  analyticsScript.dataset.goatcounter = goatCounterEndpoint;
+  analyticsScript.dataset.goatcounterSettings = JSON.stringify({
+    path: "/portfolio/",
+    no_events: true,
+  });
+  analyticsScript.src = "https://gc.zgo.at/count.v5.js";
+  document.head.append(analyticsScript);
+}
+
 const previewDialog = document.querySelector(".preview-dialog");
 
 if (typeof previewDialog?.showModal === "function") {
